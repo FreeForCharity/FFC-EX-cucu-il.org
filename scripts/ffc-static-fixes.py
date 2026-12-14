@@ -95,7 +95,11 @@ def fix_page(path, rel_dir):
     # 4. RSS
     t = re.sub(r'href="((?:\.\./)*|\./)?feed/"', 'href="' + pre + 'feed.xml"', t)
     t = re.sub(r'href="[^"]*/(?:comments/)?feed/"', 'href="' + pre + 'feed.xml"', t)
-    # 5. head additions, once
+    # 5. WordPress privacy text: the mirror turned the site address into "/"
+    t = t.replace('Our website address is: /.', 'Our website address is: ' + SITE + '.')
+    # 6. theme credits: the copy is no longer WordPress (same as 702's generic strip)
+    t = re.sub(r'(<p id="footer-info">)Designed by <a href="https://www\.elegantthemes\.com/"[^>]*>Elegant Themes</a> \| Powered by <a href="https://www\.wordpress\.org/">WordPress</a>(</p>)', r'\1\2', t)
+    # 7. head additions, once
     if MARK not in t:
         title = re.search(r'<title>([^<]*)</title>', t)
         title = title.group(1).strip() if title else 'Co-ops United of Champaign Urbana'
