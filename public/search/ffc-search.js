@@ -3,7 +3,7 @@
 ;(function () {
   var box = document.getElementById('ffc-results')
   if (!box) return
-  var root = box.getAttribute('data-root')
+  var root = '../'
   var params = new URLSearchParams(window.location.search)
   var query = (params.get('s') || '').trim()
   var page = Math.max(1, parseInt(params.get('page'), 10) || 1)
