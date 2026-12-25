@@ -8,7 +8,8 @@ nothing, so this script:
     fell back to Arial on github.io;
   - makes the few root-absolute /wp-content/ and /_ffc-assets/ references relative;
   - drops the WP Smush detector (it POSTs to /wp-admin/admin-ajax.php, a 405 here);
-  - hides the WordPress search boxes and the comment forms, which need a server;
+  - hides the comment forms, which need a server (search runs in the browser, see
+    public/search/);
   - points the RSS links at a static feed.xml (written by this script) instead of
     the WordPress /feed/ endpoint;
   - adds the head metas the FFC smoke check expects (CSP, theme-color, Open Graph,
@@ -37,8 +38,8 @@ CSP = (
 
 HIDE_CSS = (
     '<style id="%s">'
-    '#et_top_search,.et_search_outer,.et_pb_search,.widget_search,.wp-block-search,'
-    '#respond,.comment-respond,#et_mobile_nav_menu .et_search_outer{display:none!important}'
+    '#respond,.comment-respond{display:none!important}'
+    '#ffc-standard-footer{color:#fff!important}'
     '</style>' % MARK
 )
 

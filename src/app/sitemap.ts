@@ -31,8 +31,8 @@ export const PUBLIC_DIR = join(process.cwd(), 'public')
 // Directories under public/ that hold assets rather than pages. `_ffc-assets`
 // is the capture's own asset tree; anything dot- or underscore-prefixed is
 // tooling. Excluding them by name keeps a stray `index.html` in an asset folder
-// out of the sitemap.
-const NOT_A_PAGE_DIR = /^[._]/
+// out of the sitemap. `search` only lists results, so search engines skip it.
+const NOT_A_PAGE_DIR = /^(?:[._]|search$)/
 
 /**
  * Every directory under public/ that owns an index.html, expressed as the URL

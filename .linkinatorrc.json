@@ -11,7 +11,8 @@
     "^mailto:.*",
     "^tel:.*"
   ],
-  "timeout": 10000,
+  "concurrency": 1,
+  "timeout": 30000,
   "retry": true,
   "retryErrors": true,
   "retryErrorsCount": 3,
