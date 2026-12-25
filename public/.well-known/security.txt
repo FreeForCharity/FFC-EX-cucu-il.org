@@ -20,7 +20,7 @@
 
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-cucu-il.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-cucu-il.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-cucu-il.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-cucu-il.org/security-acknowledgements
+Canonical: https://cucu-il.org/.well-known/security.txt
+Canonical: https://cucu-il.org/security.txt
+Policy: https://cucu-il.org/vulnerability-disclosure-policy
+Acknowledgments: https://cucu-il.org/security-acknowledgements

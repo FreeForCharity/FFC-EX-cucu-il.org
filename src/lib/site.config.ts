@@ -205,7 +205,7 @@ export const siteConfig: SiteConfig = {
     'CUCU serves primarily housing cooperatives in Champaign-Urbana with resources, best practices, and coordination.',
   shortDescription:
     'CUCU serves primarily housing cooperatives in Champaign-Urbana with resources, best practices, and coordination.',
-  url: 'https://freeforcharity.github.io',
+  url: 'https://cucu-il.org',
   twitterHandle: '',
   contactEmail: '',
   keywords: ['Co-ops United of Champaign Urbana'],
