@@ -16,7 +16,7 @@ export default function TermsOfService() {
         <div className="aria-font">
           {/* Effective Date */}
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <em>Effective Date: 11-20-2024</em>
+            <em>Effective Date: December 25, 2026</em>
           </p>
 
           {/* Main Title */}
@@ -61,25 +61,13 @@ export default function TermsOfService() {
             Eligibility
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Our Services are available only to individuals who are at least 18 years old. By using
-            our Services, you represent and warrant that you are at least 18 years of age.
+            Anyone may read this website. It has no accounts, purchases or online donations.
           </p>
 
           {/* Use of Services */}
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
             Use of Services
           </h1>
-
-          <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
-            Account Registration
-          </h2>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            To access certain features of our Services, you may be required to register for an
-            account. You agree to provide accurate, current, and complete information during the
-            registration process and to update such information to keep it accurate, current, and
-            complete. You are responsible for safeguarding your password and for any activities or
-            actions under your account.
-          </p>
 
           <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
             Prohibited Activities
@@ -107,21 +95,6 @@ export default function TermsOfService() {
             </li>
           </ul>
 
-          {/* Donations */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">Donations</h1>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            All donations made to {siteConfig.name} are voluntary and non-refundable. By making a
-            donation, you agree to our Donation Policy, which is incorporated by reference into
-            these Terms.
-          </p>
-
-          {/* Payments */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">Payments</h1>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            All payments made to {siteConfig.name} are voluntary and non-refundable. No refunds will
-            be given due to the nonprofit nature of {siteConfig.name}.
-          </p>
-
           {/* Intellectual Property */}
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
             Intellectual Property
@@ -133,15 +106,6 @@ export default function TermsOfService() {
             are the property of {siteConfig.name} or its licensors. You agree not to use, reproduce,
             distribute, or create derivative works based on our intellectual property without our
             express written consent.
-          </p>
-
-          <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
-            User Content
-          </h2>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            By submitting content to our Services, you grant us a non-exclusive, worldwide,
-            royalty-free, and transferable license to use, reproduce, distribute, prepare derivative
-            works of, and display such content in connection with our Services.
           </p>
 
           {/* Privacy */}
